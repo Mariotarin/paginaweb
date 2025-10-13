@@ -1,0 +1,72 @@
+.top-links {
+    justify-content: flex-start;
+    display: flex;
+   margin: top 5%;
+    gap: 35px;
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.botones-top {
+    justify-content: flex-start;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.busqueda {
+   
+    width: 1000px;
+    padding: 10px;
+    background-color: rgb(235, 240, 236);
+    }
+
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.singin {
+color: rebeccapurple
+}
+
+.contenedor {
+background-image: url(/img/fondo.jpg);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+text-align: center;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+flex-flow: column;
+padding:20px 20px 20px 20px
+
+
+}
+
+h1 {
+    font-size: 6rem;
+    padding: 30px 30px 30px 30px
+    
+}
+
+h2 {
+    font: size 90px;
+    padding: 40px 40px 40px 40px
+
+}
+
+p {
+    font-size: 20px;
+    padding: 30px 30px 30px 30px
+}
+
+
+
+
+
+
